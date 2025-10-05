@@ -1,0 +1,43 @@
+* {
+    font-family: "Courier New";
+}
+
+#interface{
+    border: 2px solid black;
+    background-color: darkgray;
+    display: flex;
+    flex-direction: column;
+    max-width: 600px;
+}
+
+.cal_row,
+.cal_operator{
+    display: flex;
+    flex-direction: row;
+}
+
+#screen{
+    height: 30px;
+    background-color: aliceblue;
+    border: 1px solid black;
+    margin: 5px;
+    padding: 5px;
+    align-items: center;
+    display: flex;
+}
+
+.number,
+.operator,
+.result,
+.other{
+    margin: 5px;
+    flex: 1;
+}
+.other{
+    background-color: black;
+    color: white;
+}
+.result{
+    background-color: brown;
+    color: white;
+}
